@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+        "type": "java",
+        "name": "Main",
+        "request": "launch",
+        "mainClass": "hospitalms.Main",
+        "projectName": "Hospital-Management-System_20137b2e"
+    },
+    {
+        "type": "java",
+        "name": "Launch Hospital Management System",
+        "request": "launch",
+        "mainClass": "hospitalms.Main",
+        "projectName": "Hospital-Management-System",
+        "classPaths": [
+            "${workspaceFolder}/app/bin",
+            "${workspaceFolder}/app/hospitalms/lib/mysql-connector-j-9.6.0.jar"
+        ]
+    }
+]
+}

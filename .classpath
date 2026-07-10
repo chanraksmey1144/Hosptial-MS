@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <classpath>
-    <classpathentry kind="src" path="hospitalms"/>
+    <classpathentry kind="src" path="app/hospitalms"/>
     <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
-    <classpathentry kind="lib" path="hospitalms/lib/mysql-connector-j-9.6.0.jar"/>
-    <classpathentry kind="output" path="bin"/>
+    <classpathentry kind="lib" path="app/hospitalms/lib/mysql-connector-j-9.6.0.jar"/>
+    <classpathentry kind="output" path="app/bin"/>
 </classpath>

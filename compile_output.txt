@@ -1,0 +1,4 @@
+D:\School_RUPP\Year_2\JAVA\Hospital-Management-System\hospitalms\service\TelegramService.java:72: warning: [deprecation] URL(String) in URL has been deprecated
+            URL url = new URL(apiURL);
+                      ^
+1 warning

@@ -1,7 +1,0 @@
-{
-    "jdk.advanced.disable.nbjavac": false,
-    "java.project.outputPath": "bin",
-    "java.project.referencedLibraries": [
-        "hospitalms/lib/**/*.jar"
-    ]
-}
